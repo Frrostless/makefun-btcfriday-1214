@@ -1,10 +1,10 @@
 import os
 
-# One exact number, one reason: shorts paying funding into Friday.
+# One exact number, one reason: ETF desks hedging the call wall into the close.
 LINE = (
-    "$49,300 next Friday: perp funding is negative while spot holds "
-    "$47,500, so shorts pay to stay short into Friday; covering lifts spot, "
-    "wrong under $46,900."
+    "$49,850 next Friday: ETF desks hedging the $48,000 call wall buy into "
+    "the 4:00 p.m. ET close, and a thin book lets that flow lift spot; wrong "
+    "under $47,200."
 )
 assert 1 <= len(LINE) <= 160
 
