@@ -1,10 +1,10 @@
 import os
 
-# One exact number, one reason: the liquidation shelf under spot.
+# One exact number, one reason: shorts paying funding into Friday.
 LINE = (
-    "$45,600 next Friday: $47,400 holds a dense long-liquidation shelf; one "
-    "hourly close under it forces market sells into thin bids, wrong above "
-    "$48,300."
+    "$49,300 next Friday: perp funding is negative while spot holds "
+    "$47,500, so shorts pay to stay short into Friday; covering lifts spot, "
+    "wrong under $46,900."
 )
 assert 1 <= len(LINE) <= 160
 
