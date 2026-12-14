@@ -1,10 +1,10 @@
 import os
 
-# One exact number, one reason: the expiry pin at the heaviest strike.
+# One exact number, one reason: the liquidation shelf under spot.
 LINE = (
-    "$48,000 next Friday: expiry pins spot to the $48,000 strike where open "
-    "interest is heaviest; dealers sell every push above it into the "
-    "8:00 a.m. UTC settlement."
+    "$45,600 next Friday: $47,400 holds a dense long-liquidation shelf; one "
+    "hourly close under it forces market sells into thin bids, wrong above "
+    "$48,300."
 )
 assert 1 <= len(LINE) <= 160
 
